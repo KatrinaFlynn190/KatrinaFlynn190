@@ -1,16 +1,23 @@
-## Hi there 👋
+# Morning, I'm KatrinaFlynn190
 
-<!--
-**KatrinaFlynn190/KatrinaFlynn190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is always a bug. Software architect.
 
-Here are some ideas to get you started:
+I'm a software architect. Hello, world. Writing from Kaunas Lithuania.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+
+- C
+- JavaScript & Node.js
+- R
+- C++
+- Rust & Linux
+
+## Who am I
+
+- 📍 Based in Kaunas Lithuania
+- 🔭 Currently building a tiny web service
+
+## Interests
+
+- side projects
+- databases
